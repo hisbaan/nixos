@@ -25,6 +25,7 @@
         direnv
         gcc
         gdb
+        unstable.gh
         git
         gnumake
         go
