@@ -8,7 +8,7 @@
       emmet-language-server
       intelephense
       jdt-language-server
-      ltex-ls
+      ltex-ls-plus
       lua-language-server
       nil
       openscad-lsp
