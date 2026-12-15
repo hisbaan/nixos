@@ -4,14 +4,14 @@
   flake.modules.nixos.dev = { pkgs, ... }:
 
     let
-      claude-code = inputs.claude-code.packages.${pkgs.stdenv.hostPlatform.system}.claude-code;
+      inherit (inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}) claude-code codex;
       nub = inputs.nub.packages.${pkgs.stdenv.hostPlatform.system}.nub;
     in
 
     {
       nix.settings = {
-        substituters = [ "https://claude-code.cachix.org" ];
-        trusted-public-keys = [ "claude-code.cachix.org-1:YeXf2aNu7UTX8Vwrze0za1WEDS+4DuI2kVeWEE4fsRk=" ];
+        substituters = [ "https://cache.numtide.com" ];
+        trusted-public-keys = [ "niks3.numtide.com-1:DTx8wZduET09hRmMtKdQDxNNthLQETkc/yaX7M4qK0g=" ];
       };
 
       environment.systemPackages = with pkgs; [
@@ -22,6 +22,7 @@
         chezmoi
         claude-code
         cmake
+        codex
         direnv
         gcc
         gdb

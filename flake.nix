@@ -25,10 +25,7 @@
       url = "github:nubjs/nub";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
-    claude-code = {
-      url = "github:sadjow/claude-code-nix";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
+    llm-agents.url = "github:numtide/llm-agents.nix";
     hokum = {
       url = "github:anomalyco/hokum";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
