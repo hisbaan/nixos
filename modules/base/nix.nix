@@ -25,9 +25,7 @@ in
 
     services.fstrim.enable = true;
 
-    services.journald.extraConfig = ''
-      SystemMaxUse=500M
-    '';
+    services.journald.settings.Journal.SystemMaxUse = "500M";
 
     environment.systemPackages = with pkgs; [
       nix-output-monitor
