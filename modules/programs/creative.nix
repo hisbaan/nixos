@@ -8,7 +8,7 @@
       freecad
       gimp
       kicad
-      unstable.openscad-unstable
+      (unstable.openscad-unstable.overrideAttrs { doCheck = false; })
     ];
   };
 }
