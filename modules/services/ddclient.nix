@@ -18,5 +18,11 @@ in
         "ip.hisbaan.com"
       ];
     };
+
+    # ddclient depends on nscd to start, this sometimes races
+    systemd.services.ddclient = {
+      after = [ "nscd.service" ];
+      wants = [ "nscd.service" ];
+    };
   };
 }
