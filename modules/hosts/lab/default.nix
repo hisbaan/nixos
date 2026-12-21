@@ -32,6 +32,7 @@
       ddclient
       printing
       docker
+      wg-easy
       t3code
 
       rgb
