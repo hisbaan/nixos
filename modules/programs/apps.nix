@@ -2,7 +2,7 @@
   # General desktop applications
   flake.modules.nixos.apps = { pkgs, ... }: {
     environment.systemPackages = with pkgs; [
-      discord
+      unstable.discord
       vesktop
       flameshot
       imv
