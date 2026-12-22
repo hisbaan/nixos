@@ -37,6 +37,7 @@
 
       rgb
       logitech
+      fanatec
     ];
   };
 }
