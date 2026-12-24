@@ -19,8 +19,10 @@
         android-tools
         binutils
         unstable.bun
+        cargo
         chezmoi
         claude-code
+        clippy
         cmake
         codex
         direnv
@@ -40,7 +42,8 @@
         unstable.neovim
         postgresql
         python3
-        rustup
+        rustc
+        rustfmt
         smartmontools
         tree-sitter
         uv

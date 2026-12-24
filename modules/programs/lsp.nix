@@ -1,6 +1,6 @@
 {
   # Language servers and formatters
-  flake.modules.nixos.lsp = { pkgs, lib, ... }: {
+  flake.modules.nixos.lsp = { pkgs, ... }: {
     environment.systemPackages = with pkgs; [
       bash-language-server
       clang-tools
@@ -14,7 +14,7 @@
       openscad-lsp
       prettierd
       pyright
-      (lib.hiPrio rust-analyzer-unwrapped)
+      rust-analyzer
       stylua
       tailwindcss-language-server
       taplo
