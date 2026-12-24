@@ -20,15 +20,9 @@
       url = "github:schembriaiden/helium-browser-nix-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    nub = {
-      url = "github:nubjs/nub";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
     llm-agents.url = "github:numtide/llm-agents.nix";
-    hokum = {
-      url = "github:anomalyco/hokum";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
+    nub.url = "github:nubjs/nub";
+    hokum.url = "github:anomalyco/hokum";
   };
 
   # Every .nix file under ./modules is a flake-parts module (paths starting with `_` are skipped).
