@@ -4,7 +4,7 @@
   flake.modules.nixos.dev = { pkgs, ... }:
 
     let
-      inherit (inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}) claude-code codex;
+      inherit (inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}) claude-code codex opencode;
       nub = inputs.nub.packages.${pkgs.stdenv.hostPlatform.system}.nub;
     in
 
@@ -34,7 +34,7 @@
         pnpm
         nodejs
         nub
-        unstable.opencode
+        opencode
         openssl
         overmind
         unstable.neovim

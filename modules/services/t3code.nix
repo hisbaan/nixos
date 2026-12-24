@@ -1,8 +1,10 @@
+{ inputs, ... }:
+
 {
   flake.modules.nixos.t3code = { pkgs, ... }:
 
     let
-      t3code = pkgs.unstable.t3code;
+      inherit (inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}) t3code;
     in
 
     {
