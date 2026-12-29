@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ inputs, self, ... }:
 
 {
   flake.modules.nixos.wayland = { pkgs, ... }: {
@@ -15,6 +15,7 @@
       swappy
       swaybg
       tofi
+      self.packages.${pkgs.stdenv.hostPlatform.system}.switchblade
       wl-clipboard
       wl-clip-persist
 
