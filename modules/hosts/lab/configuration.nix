@@ -29,11 +29,13 @@
     # Networking #
     ##############
 
-    # Secondary address for caddy-lan.
     # force enable dhcp to prevent static-ip definition from disabling
     networking.interfaces.enp6s0.useDHCP = true;
     networking.interfaces.enp6s0.ipv4.addresses = [
+      # lan-only caddy
       { address = "192.168.18.251"; prefixLength = 24; }
+      # lan access to public caddy without router source nat
+      { address = "192.168.18.252"; prefixLength = 24; }
     ];
 
     boot.kernel.sysctl."net.ipv4.ip_nonlocal_bind" = 1;
