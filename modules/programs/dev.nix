@@ -5,6 +5,7 @@
 
     let
       inherit (inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}) claude-code codex opencode;
+      blood = inputs.blood.packages.${pkgs.stdenv.hostPlatform.system}.blood;
       nub = inputs.nub.packages.${pkgs.stdenv.hostPlatform.system}.nub;
     in
 
@@ -18,6 +19,7 @@
         atlas
         android-tools
         binutils
+        blood
         unstable.bun
         cargo
         chezmoi

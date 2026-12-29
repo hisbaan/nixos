@@ -21,6 +21,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     llm-agents.url = "github:numtide/llm-agents.nix";
+    blood.url = "github:sakompella/blood.nix";
     nub.url = "github:nubjs/nub";
     hokum.url = "github:anomalyco/hokum";
   };
